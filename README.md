@@ -6,7 +6,7 @@ Thay vì dùng nhiều nút, chúng ta tận dụng **single click** và **doubl
 
 ## Yêu cầu phần cứng
 - ESP32 DevKit
-- 1 LED ngoài (nối vào GPIO25 qua điện trở 220Ω)
+- 1 LED ngoài (nối vào GPIO26 qua điện trở 1kΩ)
 - 1 nút nhấn (nối vào GPIO25, sử dụng `INPUT_PULLUP`)
 - Breadboard, dây nối
 
